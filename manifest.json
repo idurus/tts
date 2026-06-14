@@ -1,0 +1,358 @@
+{
+  "Language": {
+    "Culture": "ru-RU"
+  },
+  "Name": "F5-TTS Синтез речи",
+  "Properties": {
+    "Enabled": {
+      "Type": "Toggle",
+      "Label": "Активен",
+      "Value": true
+    },
+    "GradioURL": {
+      "Type": "Text",
+      "Label": "URL сервера F5-TTS (Gradio)",
+      "Value": "http://localhost:7860"
+    },
+    "RefAudioPath": {
+      "Type": "Text",
+      "Label": "Путь к референс-аудио (по умолчанию)",
+      "Value": "http://localhost:8079/voice.wav"
+    },
+    "RefAudioText": {
+      "Type": "Text",
+      "Label": "Транскрипция референс-аудио (по умолчанию)",
+      "Value": ""
+    },
+    "RemoveSilence": {
+      "Type": "Toggle",
+      "Label": "Удалять тишину",
+      "Value": false
+    },
+    "Volume": {
+      "Type": "Slider",
+      "Label": "Громкость",
+      "Value": 50,
+      "Min": 0,
+      "Max": 100,
+      "Step": 2
+    },
+    "Gain": {
+      "Type": "Slider",
+      "Label": "Усиление",
+      "Value": 1,
+      "Min": 1,
+      "Max": 5,
+      "Step": 0.1
+    },
+    "PlaybackRate": {
+      "Type": "Slider",
+      "Label": "Скорость воспроизведения",
+      "Value": 100,
+      "Min": 25,
+      "Max": 200,
+      "Step": 1
+    },
+    "PreservesPitch": {
+      "Type": "Toggle",
+      "Label": "Сохранять высоту голоса",
+      "Value": true
+    },
+    "SoundNotification": {
+      "Type": "Toggle",
+      "Label": "Звуковое оповещение",
+      "Value": false
+    },
+    "MessageQueue": {
+      "Type": "Toggle",
+      "Label": "Очередь сообщений",
+      "Value": true
+    },
+    "BeforeMessagePauseTime": {
+      "Type": "Slider",
+      "Label": "Пауза перед сообщением",
+      "Value": 0,
+      "Min": 0,
+      "Max": 5,
+      "Step": 0.1
+    },
+    "MessagePauseTime": {
+      "Type": "Slider",
+      "Label": "Пауза между сообщениями",
+      "Value": 1,
+      "Min": 0,
+      "Max": 5,
+      "Step": 0.1
+    },
+    "SkipVoiceTextLimit": {
+      "Type": "Toggle",
+      "Label": "Не озвучивать при превышении лимита",
+      "Value": false
+    },
+    "VoiceTextLimit": {
+      "Type": "Slider",
+      "Label": "Ограничение длины текста",
+      "Value": 500,
+      "Min": 0,
+      "Max": 500,
+      "Step": 1
+    },
+    "SpeakAll": {
+      "Type": "Toggle",
+      "Label": "Озвучивать все сообщения",
+      "Value": false
+    },
+    "SpeakReply": {
+      "Type": "Toggle",
+      "Label": "Озвучивать сообщения с ответом",
+      "Value": true
+    },
+    "SpeakSelected": {
+      "Type": "Toggle",
+      "Label": "Озвучивать выделенные сообщения",
+      "Value": true
+    },
+    "SpeakSubscribers": {
+      "Type": "Toggle",
+      "Label": "Озвучивать сообщения подписчиков",
+      "Value": false
+    },
+    "SpeakVIPs": {
+      "Type": "Toggle",
+      "Label": "Озвучивать сообщения VIP-пользователей",
+      "Value": false
+    },
+    "SpeakModerators": {
+      "Type": "Toggle",
+      "Label": "Озвучивать сообщения модераторов",
+      "Value": true
+    },
+    "SpeakUserName": {
+      "Type": "Toggle",
+      "Label": "Озвучивать имена",
+      "Value": false
+    },
+    "SpeakLinks": {
+      "Type": "Toggle",
+      "Label": "Озвучивать ссылки",
+      "Value": false
+    },
+    "SpeakEmoticons": {
+      "Type": "Toggle",
+      "Label": "Озвучивать смайлики",
+      "Value": true
+    },
+    "UseKeywords": {
+      "Type": "Toggle",
+      "Label": "Использовать ключевые слова",
+      "Value": false
+    },
+    "Keywords": {
+      "Type": "Text",
+      "Label": "Ключевые слова",
+      "Value": "!say !s"
+    },
+    "RemoveKeywords": {
+      "Type": "Toggle",
+      "Label": "Удалять ключевые слова из сообщений",
+      "Value": true
+    },
+    "WordIgnoring": {
+      "Type": "Text",
+      "Label": "Игнорирование слов или символов",
+      "Value": "@"
+    },
+    "PhrasesText": {
+      "Type": "Text",
+      "Label": "Фильтр слов и фраз",
+      "Value": "",
+      "MaxHeight": 52
+    },
+    "BlackListText": {
+      "Type": "Text",
+      "Label": "Черный список",
+      "Value": "Nightbot, Moobot, StreamElements",
+      "MaxHeight": 52
+    },
+    "WhiteListText": {
+      "Type": "Text",
+      "Label": "Белый список",
+      "Value": "",
+      "MaxHeight": 52
+    },
+    "UserPairing": {
+      "Type": "Repeater",
+      "Label": "Сопоставление автора с голосом",
+      "Value": [],
+      "MaxHeight": 315,
+      "Properties": {
+        "NameOrID": {
+          "Type": "Text",
+          "Label": "Имя или ID пользователя",
+          "Value": ""
+        },
+        "RefAudioPath": {
+          "Type": "Text",
+          "Label": "Путь к референс-аудио",
+          "Value": ""
+        },
+        "RefAudioText": {
+          "Type": "Text",
+          "Label": "Транскрипция референс-аудио",
+          "Value": ""
+        }
+      }
+    },
+    "TextReplacements": {
+      "Type": "Repeater",
+      "Label": "Замена текста",
+      "Value": [],
+      "MaxHeight": 315,
+      "Properties": {
+        "Text": {
+          "Type": "Text",
+          "Label": "Текст",
+          "Value": ""
+        },
+        "Replace": {
+          "Type": "Text",
+          "Label": "Замена",
+          "Value": ""
+        }
+      }
+    },
+    "SpeakFollow": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие отслеживания",
+      "Value": false
+    },
+    "FormatFollowMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения об отслеживании",
+      "Value": "{UserName} отслеживает {Service} канал"
+    },
+    "SpeakSubscription": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие подписки",
+      "Value": false
+    },
+    "FormatSubscriptionMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о подписке",
+      "Value": "{UserName} подписался на {Service} канал"
+    },
+    "SpeakDonation": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие пожертвования",
+      "Value": false
+    },
+    "FormatDonationMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о пожертвовании",
+      "Value": "{UserName} поддержал на {Amount} {Symbol}"
+    },
+    "FormatDonationWithMessageMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о пожертвовании с сообщением",
+      "Value": "{UserName} поддержал на {Amount} {Symbol} и сказал {Message}"
+    },
+    "SpeakReward": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие награды",
+      "Value": false
+    },
+    "FormatRewardMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о награде",
+      "Value": "{UserName} использовал награду {Name}"
+    },
+    "FormatRewardWithMessageMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о награде c сообщением",
+      "Value": "{UserName} использовал награду {Name} и сказал {Message}"
+    },
+    "MinRewardAmount": {
+      "Type": "Text",
+      "Label": "Минимальное кол-во для озвучивания",
+      "Value": "0"
+    },
+    "OnlyRewardPairing": {
+      "Type": "Toggle",
+      "Label": "Только сопоставленные награды",
+      "Value": false
+    },
+    "RewardPairing": {
+      "Type": "Repeater",
+      "Label": "Сопоставление награды с голосом",
+      "Value": [],
+      "MaxHeight": 315,
+      "Properties": {
+        "NameOrAmount": {
+          "Type": "Text",
+          "Label": "Название или стоимость",
+          "Value": ""
+        },
+        "RefAudioPath": {
+          "Type": "Text",
+          "Label": "Путь к референс-аудио",
+          "Value": ""
+        },
+        "RefAudioText": {
+          "Type": "Text",
+          "Label": "Транскрипция референс-аудио",
+          "Value": ""
+        }
+      }
+    },
+    "SpeakSupport": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие поддержки",
+      "Value": false
+    },
+    "FormatSupportMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о поддержке",
+      "Value": "{UserName} поддержал на {Amount} {CurrencyType}"
+    },
+    "MinSupportAmount": {
+      "Type": "Text",
+      "Label": "Минимальное кол-во для озвучивания",
+      "Value": "0"
+    },
+    "SpeakRaid": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие рейда",
+      "Value": false
+    },
+    "FormatRaidMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о рейде",
+      "Value": "{UserName} начал рейд на {Service} канал и привел {Viewers} зрителей"
+    },
+    "MinRaidViewers": {
+      "Type": "Text",
+      "Label": "Минимальное кол-во зрителей для озвучивания",
+      "Value": "0"
+    },
+    "SpeakHost": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие ретрансляции",
+      "Value": false
+    },
+    "FormatHostMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о ретрансляции",
+      "Value": "{UserName} начал ретрансляцию {Service} канала"
+    },
+    "SpeakGiftSubscription": {
+      "Type": "Toggle",
+      "Label": "Озвучивать событие о подарочной подписке",
+      "Value": false
+    },
+    "FormatGiftSubscriptionMessage": {
+      "Type": "Text",
+      "Label": "Форматирование сообщения о подарочной подписке",
+      "Value": "{UserName} подарил {Count} подписку"
+    }
+  }
+}
